@@ -9,8 +9,7 @@ course organizing through course collections
 course indexing
 course grades collection and communication (for analytics)
 
-
-Community And Collaboration
+**Community And Collaboration**
 forum
 chat
 polls?
